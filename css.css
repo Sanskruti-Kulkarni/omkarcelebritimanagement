@@ -1,0 +1,152 @@
+/* main.css — Shared Styles for All Pages */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #f4f7f9;
+  color: #2c3e50;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+/* Header & Nav */
+header {
+  background: linear-gradient(90deg, #1d3557, #457b9d);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.8rem;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+nav a:hover,
+nav a.active,
+nav a[aria-current="page"] {
+  background-color: #a8dadc;
+  color: #1d3557;
+  transform: scale(1.1);
+  font-weight: 700;
+}
+
+/* Layout */
+main {
+  max-width: 960px;
+  margin: 3rem auto 5rem;
+  padding: 0 1rem;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1d3557;
+  border-left: 6px solid #457b9d;
+  padding-left: 0.5rem;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(70, 130, 180, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(70, 130, 180, 0.4);
+}
+
+/* Form */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1.8px solid #ddd;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+form input:focus, form textarea:focus {
+  border-color: #457b9d;
+  outline: none;
+  box-shadow: 0 0 6px #457b9daa;
+}
+form button {
+  background: #1d3557;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+form button:hover {
+  background: #457b9d;
+}
+
+/* Footer */
+footer {
+  background: #1d3557;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 0.9rem;
+  letter-spacing: 1.2px;
+}
+
+@media (max-width: 480px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+  nav a {
+    margin-left: 0.8rem;
+    font-size: 0.9rem;
+    padding: 5px 8px;
+  }
+}
